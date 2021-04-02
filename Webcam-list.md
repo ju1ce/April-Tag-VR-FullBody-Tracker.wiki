@@ -14,7 +14,7 @@ Notes:
 ## PS3 Eye camera
 Performance: Fast/Medium, depending on lighting
 
-Best parameters: 70 fps, cant set other
+Best parameters: 70 fps, cant set gain or exposure
 
 Notes: 
 * To use the camera directly in ApriltagTrackers, you need the PS3Eye Directshow driver, also known as the PS eye universal driver. This driver does not support changing gain and exposure, which means you need good lighting to get good performance.
