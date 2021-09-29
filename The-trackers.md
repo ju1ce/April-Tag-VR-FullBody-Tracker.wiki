@@ -1,6 +1,6 @@
 ### How the trackers work
 
-![apriltag_marker](images/apriltag_marker.png)
+![apriltag_marker](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/tree/masterimages/apriltag_marker.png)
 
 This is a single Apriltag marker. Each marker has a white square in the middle that is used for detection and an unique pattern of black and white for identification. This means that a single marker must always be completely visible and completely flat in order to be detected.
 
@@ -8,23 +8,23 @@ A tracker is composed of multiple markers facing diffrent directions, which ensu
 
 The simplest version of three trackers is the following: Tracker 0 made of marker 0 and 1, tracker 1 of marker 45 and 46 and tracker 3 of marker 90 and 91. To prevent bending, they are glued to cardboard. Each of them are glued together at an 90° angle. To make them yourselves, print the Apriltag.pdf file. Refer to the below photos to cut them out and glue them properly.
 
-![where_to_cut](images/wheretocut.png)
+![where_to_cut](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/tree/masterimages/wheretocut.png)
 
 Cut along the red lines, bend along the blue lines. Print the image without the lines.
 
-![trackers1](images/trackers1.png)
+![trackers1](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/tree/masterimages/trackers1.png)
 
 How the trackers should look like from the front
 
-![trackers2](images/trackers2.png)
+![trackers2](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/tree/masterimages/trackers2.png)
 
 How the trackers should look like from the top
 
-![trackers3](images/trackers3.png)
+![trackers3](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/tree/masterimages/trackers3.png)
 
 Close up of whats behind the leg trackers. Notice the small piece of cardboard for support against bending and the hooks for rubber bands.
 
-![trackers4](images/trackers4.png)
+![trackers4](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/tree/masterimages/trackers4.png)
 
 Tracker 0 will be used on our hips, and, since the rubber bands will stretch it more, should use some additional supports. I used some wire, but you can rather just use more cardboard.
 
