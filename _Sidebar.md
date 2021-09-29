@@ -18,6 +18,8 @@
 
 - [Starting detection](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/starting-detection)
 
+- [Calibrating playspace](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/calibrating-playspace)
+
 ## Other
 
 - [Parameters](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/parameters)
