@@ -1,9 +1,10 @@
 ## [Home](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki)
 ## Setup
-[Requirements](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Requirements)
 
-[Connecting a camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Connecting-a-camera)
+-[Requirements](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Requirements)
 
-[Phone software list](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Phone-software-list)
+-[Connecting a camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Connecting-a-camera)
 
-[Webcams](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Webcam-list)
+-[Phone software list](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Phone-software-list)
+
+-[Webcams](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Webcam-list)
