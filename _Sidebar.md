@@ -2,7 +2,7 @@
 
 ### [Requirements](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Requirements)
 
-## Setup
+## [Setup](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Setup)
 
 - [Connecting a camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Connecting-a-camera)
 
