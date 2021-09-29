@@ -26,6 +26,18 @@ Notes:
 * In the downloaded folder, in the utilities map, there is a script to set exposure, gain and focus automaticaly.
 * To get it working as a wired webcam, use your phones USB internet tethering. Dont forget to turn of mobile data, just in case!
 
+## Reincubate camo
+Platform: IOS
+
+Price: Free
+
+Settable parameters: exposure, gain, focus
+
+Connection: Wired, WiFi
+
+Notes:
+* Might not work with ApriltagTrackers directly, some people need to use something like OBS to bridge its output to att
+
 ## DroidCam OBS
 
 Platform: Android/IOS
