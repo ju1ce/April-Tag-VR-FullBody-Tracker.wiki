@@ -10,8 +10,6 @@
 
 - [The trackers](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/the-trackers)
 
-- [The driver](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/the-driver)
-
 - [Calibrating camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/calibrating-camera)
 
 - [Calibrating trackers](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Calibrating-trackers)
