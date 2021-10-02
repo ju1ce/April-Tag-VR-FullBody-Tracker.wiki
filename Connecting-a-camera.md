@@ -20,9 +20,7 @@ A quick comparison of diffrent methods can be found in the [Camera method compar
 
 ## Tutorial
 
-Start the camera or stop it if its already running. This button will open the camera that you have written in the parameters tab. To ensure its working correctly, enable the Show preview checkbox.
-
-If the camera fails to start, ensure that your camera is conencted and running, that you have written the correct id/address, and that you have saved the parameters after changing them. If you are using an USB webcam or OBS, try a diffrent id - it will be in the range of 0-10. You may also have to set the correct camera width/height in the parameters.
+Below are tutorials for USB webcams, and for the Android app IP-Webcam. Make sure you get it working as optimaly as you can before continuing!
 
 ## USB webcam specific parameters
 
