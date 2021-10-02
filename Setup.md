@@ -1,5 +1,3 @@
-## Setup
-
 A short overview of all the steps to configure ApriltagTrackers.
 
 ### [Connecting a camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Connecting-a-camera)
