@@ -2,6 +2,8 @@ At first, the trackers will be in the floor. You need to calibrate playspace in 
 
 A camera should now appear in SteamVR, and six fields should appear in the program.
 
+### Calibration with controllers
+
 To calibrate your playspace, you have to align the camera in SteamVR with your camera IRL. To do this, you can grab the camera by pressing the trigger on your left controller. Move the camera to its place, then press trigger again to drop it.
 
 When camera is in position, you must also rotate it so the trackers in SteamVR will align with your trackers IRL. You can do this by pressing grip on your left controller. You can then move the trackers into their correct positions, and press grip again to drop them.
