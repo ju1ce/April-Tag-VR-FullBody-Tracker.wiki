@@ -6,7 +6,7 @@
 
 - [Connecting a camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Connecting-a-camera)
 
-  -[Camera method comparison](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Comparison-of-camera-methods)
+  - [Camera method comparison](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Comparison-of-camera-methods)
 
 - [The trackers](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/the-trackers)
 
