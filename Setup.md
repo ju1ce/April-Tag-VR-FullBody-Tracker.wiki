@@ -10,10 +10,6 @@ How to connect your camera to ApriltagTrackers and check whether it meets the re
 
 Make the trackers base out of cardboard, foam or 3d printed, and glue the (regularly) printed, drawn or retroreflective markers to them.
 
-### [The driver](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/the-driver)
-
-Install the driver using the provided installer.
-
 ### [Calibrating camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/calibrating-camera)
 
 Calibrate the cameras lens distortion and field of view.
@@ -24,8 +20,7 @@ Calibrate the shape of the trackers.
 
 ### [Connecting to SteamVR](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Connecting-to-steamvr)
 
-Connect to the steamvr driver.
-TODO:Merge this step with The driver?
+Installing the SteamVR driver and connecting ATT to it.
 
 ### [Starting detection](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/starting-detection)
 
