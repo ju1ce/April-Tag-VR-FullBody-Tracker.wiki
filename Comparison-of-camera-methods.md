@@ -10,6 +10,8 @@ A quick comparison of diffrent methods you can use for ATT. You should always ju
 
 If you have a USB camera, you should try that first. If it turns out to not support manual exposure control, you can switch to a phone later. A ps3 eye camera will work, but just barely due to its low resolution.
 
+---
+
 ### Using IP-Webcam wireless:
 
 #### Pros:
@@ -30,6 +32,8 @@ if you dont know how.
 
 To ensure the camera is working as well as it can, refer to the [Start/Stop camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker#startstop-camera) part.
 
+---
+
 ### Using IP-Webcam wired:
 
 #### Pros:
@@ -46,6 +50,8 @@ If you dont have a good wifi connection, but have a half recent android phone, y
 For this we will use our phones network over USB feature. This is usually used to share the phones network or wifi with a computer, but if we disable wifi and mobile network on our phone, we can also use it as a direct connection between our phone and PC. First disable wifi and mobile network. Then connect your phone to your PC with a USB cable. Now enable the internet over USB option on your phone. Now, you can follow the same instructions as for the wireless one!
 
 NOTE: Make sure that your networks are disabled or this won't work!
+
+---
 
 ### Using DroidCam OBS:
 
@@ -64,3 +70,19 @@ While this one can work, I would suggest against using it as other options perfo
 First, follow the DroidCam OBS official tutorial to get the phone-OBS connection. Use the 720p video resolution to ensure there is no watermark.
 Then, follow the OBS VirtualCam plugin tutorial to stream to a virtual camera.
 The phone will now act as a regular webcam.
+
+---
+
+### Using Reincubate Camo
+
+#### Pros:
+
+* Works on Iphones
+* Supports manual exposure control
+
+#### Cons:
+
+* Sometimes doesn't work directly with ATT, and needs a seperate program such as OBS as a bridge
+* Higher latency
+
+This is currently regarded as the best option for IOS. Use the app to connect the phone to a PC, after which it will behave as a regular USB webcam.
