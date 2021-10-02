@@ -1,6 +1,17 @@
 ## Connecting a camera
 
-The first step is connecting a camera feed to you computer. This step is probably the most complex, since you will have to find out what works best for you.
+The first step is connecting a camera feed to you computer, refine its parameters and check whether it meets the requirements for good tracking. You can also use a phone.
+
+**OPTIMAL CAMERA FEATURES:**
+
+- **Resolution:** A resolution of 720p is usualy optimal. 480p can work, but you will have reduced range of detection.
+- **FPS:** While 60fps can help, it is not necesary. 30fps cameras are enough.
+- **FOV:** Any will work, but low FOV cameras will reduce your play space. 90° or more is preferred in order to cover your whole playspace if you put it into a corner.
+- **The most important feature of your camera is MANUAL EXPOSURE CONTROL.** Not having this feature means that your camera will have motion blur, which will break detection when you move.
+
+Try whatever camera you have before buying any specificaly for this!
+
+This step is probably the most complex, since you will have to find out what works best for you.
 Each of the methods has its pros and cons, so try them out and see what works best. If you know of any other option, feel free to use that!
 
 This tutorial only outlines the methods to connect a camera, and their pros and cons. If you have problems related to these, you should refer to their official tutorials. You should get it working before continuing with the tutorial.
