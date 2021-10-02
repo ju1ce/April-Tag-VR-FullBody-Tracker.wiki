@@ -10,8 +10,6 @@ A quick comparison of diffrent methods you can use for ATT. You should always ju
 
 If you have a USB camera, you should try that first. If it turns out to not support manual exposure control, you can switch to a phone later. A ps3 eye camera will work, but just barely due to its low resolution.
 
-To ensure the camera is working as well as it can, refer to the [Start/Stop camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker#startstop-camera) part.
-
 ### Using IP-Webcam wireless:
 
 #### Pros:
