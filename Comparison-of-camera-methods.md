@@ -1,3 +1,5 @@
+A quick comparison of diffrent methods you can use for ATT. You should always just test whatever you have at hand first.
+
 ### Using a USB webcam:
 
 #### Pros:
