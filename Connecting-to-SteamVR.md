@@ -1,9 +1,44 @@
-Make sure SteamVR is started. When you press this button, the program will connect. If the connection will succeed, you will se the trackers and a base station on the status window, next to the hmd and controllers.
+## Installing the SteamVR driver
 
-If you quit SteamVR but not the program, you have to press this button again after starting it again. Press yes when it asks to restart the connection.
+**Since version 0.4, we have an installer! Simply run install_driver.exe from driver_files and it will do these steps for you!**
+
+### Manual driver installation
+
+**Note:** This shouldn't be necesarry in most cases. Only do it if the installer fails for whatever reason.
+
+Inside the driver_files folder, there is a apriltagtrackers folder. Copy this folder to "Steam/steamapps/common/SteamVR/drivers". Now, open "Steam/config/steamvr.vrsettings" and, under "steamvr", add the field ```"activateMultipleDrivers" : true,``` . The section will now look something like:
+```
+"steamvr" : {
+      "activateMultipleDrivers" : true,
+      "installID" : "17046041383408253036",
+      "lastVersionNotice" : "1.15.10",
+      "lastVersionNoticeDate" : "1605567489",
+      "showAdvancedSettings" : true
+   },
+```
+
+This will ensure that every time we launch steamvr, it will start the driver as well.
+
+## Connecting to SteamVR
+
+When you press the Connect to SteamVR button, the program will connect. It will also start SteamVR if its not started already. If the connection will succeed, you will se the trackers and a base station on the status window, next to the hmd and controllers.
 
 ![steamvr_connection](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/steamvr_connect.gif)
 
-Place your camera somewhere somewhere around hip height. Since v0.3, the direction of the camera does not matter.
+Place your camera somewhere somewhere around hip height, facing a bit downward - figure out the position and angle that will give you the most coverage of all your trackers.
 
-If the trackers do not show up on the status window, but pressing Connect to SteamVR throws no error, you have not added the activateMultipleDrivers option to the config - try doing that again, but be careful where you put it and that comma is in the correct place.
+### Error code 2
+
+If you get error code 2, it means that the driver isn't running. Make sure that install_driver.exe correctly installs the driver, and check whether the driver is disabled in settings. (SteamVR Settings -> Startup -> Addons -> apriltagtrackers, make sure it is on).
+
+You can also take a look at the vrserver.txt file (in Steam/logs), and search it for apriltagtrackers. It should find a line that goes something like ```apriltagtrackers: Activating AprilTag Driver Bridge v0.5.4...```. Lines after that should give you a clue at what went wrong.
+
+If you can't find that line, the driver was not installed correctly. If install_driver.exe fails to install it, you can try to install it manualy.
+
+### Other errors
+
+If you get any other error, the first thing to try is to restart SteamVR. Make sure it isn't running as Administrator. In rare cases, you may have to reinstall SteamVR as well.
+
+### No error
+
+If the trackers do not show up on the status window, but pressing Connect to SteamVR throws no error, activateMultipleDrivers option wasnt correctly added to the config - try doing that manualy, but be careful where you put it and that comma is in the correct place.
