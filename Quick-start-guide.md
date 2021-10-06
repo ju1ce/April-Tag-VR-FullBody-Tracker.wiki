@@ -1,5 +1,7 @@
 A short guide that will only describe the most important parts of setup. This only describes the bare essentials to get tracking working, you will still have to refine the parameters later to get optimal tracking!
 
+If you get stuck at any step, make sure to read its full tutorial page which should describe it in more detail.
+
 ### [Connecting a camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Connecting-a-camera)
 
 The most important part with your camera is that you have manual exposure control! Select which camera you want with the IP/ID of camera parameter. Check the Show preview checkbox, and press Open camera to test the camera.
