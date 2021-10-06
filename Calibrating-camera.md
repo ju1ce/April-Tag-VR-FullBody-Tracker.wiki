@@ -1,4 +1,4 @@
-This will start the camera calibration sequence. Print the charuco_board.jpg from print files and place it onto a flat surface. Turn off camera preview before starting. This must only be done the first time you use this program and if you change the camera you are using.
+This will start the camera calibration sequence. Print the charuco_board.jpg from print files and place it onto a flat surface, or just display it on a monitor. Turn off camera preview before starting. This must only be done the first time you use this program and if you change the camera you are using.
 
 Make sure autofocus is disabled on your camera!
 
@@ -10,7 +10,7 @@ Another indicator of how well calibrated is the camera is the grid: it has to be
 
 Sometimes, if the picture is too blurry or the lightning is bad, the pattern wont be detected. Make sure you have uniform lighting.
 
-Alternatively, you can display the image on the screen and calibrate with that, but the calibration may be worse or not work at all. You can also switch to the old calibration using a chessboard in the params, in case you cant get the new board printed but you have a chessboard around.
+Alternatively, you can display the image on the screen and calibrate with that. Some people report better results that way.
 
 ![camera_calibration](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/camera_calib.gif)
 
