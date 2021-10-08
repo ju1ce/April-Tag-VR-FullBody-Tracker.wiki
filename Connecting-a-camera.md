@@ -34,21 +34,37 @@ When camera is opened properly, you will see its resolution and fps in the upper
 
 ## USB webcam specific parameters
 
-We must ensure the camera is opened correctly. The preview window is not scaled - if you use a 1080p camera, the window will be over the whole screen. If its too small or has black bars around it, we have to fix it. First, enter the correct width and height parameters.
+For usb webcams, the ID/IP of camera will be a number, like 0,1,2 etc. Try a number, save, and attempt to open camera until you find the correct one!
 
-If that doesn't work, or the window still has black bars despite being larger, we have to look at the camera api. Changing it to DirectShow, so 700, should fix the resolution problem. But the camera may now have a low fps - in that case, drop the resolution down to 720p.
+When you find the correct camera, we now have to set the settings correctly. In the params tab, set the camera width and height to the resolution of your camera (1280/720 or 1920/1080 for hd and full hd, but check for your camera specificaly!), and set the FPS if it is more than 30.
 
-If the camera does not work no matter the parameters, you may open it through OBS, then stream it through the virtualcam plugin.
-
-This is not enough to ensure good tracking however - we still have to remove as much motion blur from the camera as we can, or tracking will fail when we move. To do this, we have to lower the exposure of the camera. First step, if the camera supports 60fps, set it here.
-
-Then, there are a couple of options to set exposure based on your camera. First is on your camera software - some cameras, like logitech, have their own software where you can set exposure and gain. Second, if you use the directshow api, you can set open camera settings, save, open camera - settings should show up. Third, you can check the enable bottom 3 options, and write the values there.
-
+Second, you want to set Camera API to 700 and check the Open camera settings parameter. This should give you more control over your camera. Next time you open the camera, the following window should open:
 
 ![camera_gain](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/connecting-a-camera-settinggain.png)
 
+![camera_exp](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/connecting-a-camera-settingexposure.png)
 
-For the actual settings, we first have to disable autoexposure. On the settings window this will be a checkbox, in the params tab its usualy 0. For exposure, this value is usualy in exponents of 2. We want at least 8ms, which is -7, but idealy 4ms, or -8. For gain, just set it high enough that the image looks normaly bright.
+Set exposure to -8 (or at least -7) and gain as high as you have to so the image is bright enough. Put it to max if you have to!
+
+If the option is greyed out, your camera probably doesnt support manual exposure.
+
+### Camera doesnt open if I use API 700!
+
+Use Camera API preference of 0 then, it will still work fine. You do lose the ability to change exposure using the Open camera settings parameter, however, meaning you will have to use other methods to set exposure, described below.
+
+### Camera is low FPS if I use API 700!
+
+Usualy, reducing the camera resolution to 720p should be enough. Alternatively, you can use API preference of 0. You do lose the ability to change exposure using the Open camera settings parameter, however, meaning you will have to use other methods to set exposure, described below.
+
+### Camera doesn't open no matter the parameters
+
+If camera doesn't open, first step is to plug the camera into another USB port. Try both API preference 0 and 700. If nothing works, you may have to open the camera through OBS, and then bridge the stream into ATT from there using the virtualcam plugin. (you NEED the virtualcam plugin, not the built in virtual camera!)
+
+### Alternative methods of setting exposure
+
+If you cannot use the Open camera settings paramter, you may try the last 4 options in the Camera parameters section. Check Enable next 3 parameters, set camera autoexposure to 0, camera exposure to -7 and camera gain to 255, and try to open the camera. You should notice a diffrence if it worked properly.
+
+Some cameras also come with software that allows setting exposure and gain - if you have that, you can use it as well.
 
 Once that is set, there is one more parameter to look at - you can check the Rotate camera parameters to rotate the camera sideways. This will give you more vertical space, meaning you can be closer to the camera.
 
