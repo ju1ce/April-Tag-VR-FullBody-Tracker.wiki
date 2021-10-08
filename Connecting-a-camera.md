@@ -26,6 +26,12 @@ To select which camera to open, use the IP/ID of camera parameter. To check whet
 
 **Don't forget to set the Quad decimate parameter as well!** Good values are 1 for 480p, 2 for 720p and 3 for 1080p. You will refine this parameter later.
 
+![start_camrea_button](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/connecting-a-camera-opencamera.png)
+
+When camera is opened properly, you will see its resolution and fps in the upper left corner. Make sure it is correct!
+
+![camera_preview](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/connecting-a-camera-camerapreview.png)
+
 ## USB webcam specific parameters
 
 We must ensure the camera is opened correctly. The preview window is not scaled - if you use a 1080p camera, the window will be over the whole screen. If its too small or has black bars around it, we have to fix it. First, enter the correct width and height parameters.
@@ -37,6 +43,10 @@ If the camera does not work no matter the parameters, you may open it through OB
 This is not enough to ensure good tracking however - we still have to remove as much motion blur from the camera as we can, or tracking will fail when we move. To do this, we have to lower the exposure of the camera. First step, if the camera supports 60fps, set it here.
 
 Then, there are a couple of options to set exposure based on your camera. First is on your camera software - some cameras, like logitech, have their own software where you can set exposure and gain. Second, if you use the directshow api, you can set open camera settings, save, open camera - settings should show up. Third, you can check the enable bottom 3 options, and write the values there.
+
+
+![camera_gain](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/connecting-a-camera-settinggain.png)
+
 
 For the actual settings, we first have to disable autoexposure. On the settings window this will be a checkbox, in the params tab its usualy 0. For exposure, this value is usualy in exponents of 2. We want at least 8ms, which is -7, but idealy 4ms, or -8. For gain, just set it high enough that the image looks normaly bright.
 
