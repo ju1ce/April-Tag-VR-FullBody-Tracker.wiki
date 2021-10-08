@@ -18,6 +18,8 @@ Just enter the IP from the app into the IP/ID of camera. Use a resolution of aro
 
 ## [The trackers](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/the-trackers)
 
+While it is possible to make trackers for 360° tracking, it is recomended to first make 180° version to get a feel for how things work, and upgrade to 360° later.
+
 Print the apriltags_front_475 if you use A4 paper and apriltags_front_450 if you use US letter paper. First row is tracker 0, second 1 and last 2, each containing 2 markers. Make a body for each tracker out of cardboard, which will hold the two markers at a 90° angle. Use something like a rubber band or velcro to fix them to your body.
 
 Make sure that the corner is reinforced and that it stays at a 90° angle, that the trackers are sturdy and dont bend, and that the markers are not covered by anything. Measure the **white square** of your printed markers and input the measurement into the Marker size parameter.
