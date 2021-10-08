@@ -3,6 +3,8 @@ Below are short descriptions of the parameters you can set.
 
 When changing parameters, make sure that you press save or they will not take effect! While some changes will work immediately after saving, you may need to restart tracking for others (press the Start button on the camera tab to stop, then press Start again to start. You do not need to recalibrate playpace after doing this).
 
+Always change one parameter at a time, so if ATT stops working correctly at any point you know what parameter is to blame!
+
 ## Camera parameters
 
 Here are all the parameters for opening the camera and its settings.
