@@ -1,4 +1,6 @@
 Welcome to the April-Tag-VR-FullBody-Tracker wiki!
 
-I will probably put the whole tutorial here some day, but for now, let it be a place for people to share their setups.
+The wiki is still a work in progress, but it should contain most of the information to get ATT working on the latest beta.
+
+Use the sidebar to begin.
 
