@@ -10,4 +10,20 @@ Another indicator of how well calibrated is the camera is the grid: it has to be
 
 Sometimes, if the picture is too blurry or the lightning is bad, the pattern wont be detected. Make sure you have uniform lighting.
 
+## Examples of calibration:
+
+### Great calibration
+
+![great-calibration](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/calibrate-camera-great.gif)
+
+### Okay calibration
+
+![ok-calibration](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/calibrate-camera-ok.gif)
+
+### Bad calibration
+
+![bad-calibration](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/calibrate-camera-bad.gif)
+
 Video example of calibration is avalible [here](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/calibrate-camera-video.mkv)
+
+(Yes, its a download. Ill try to fix it so you can just watch it in the browser soon.)
