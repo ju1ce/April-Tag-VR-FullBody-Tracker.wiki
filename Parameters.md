@@ -33,6 +33,8 @@ The FPS of your camera. If you want to use a 60fps camera, set this to 60.
 
 When you open your camera, having this checked will attempt to open the window for setting hardware parameters of camera. This can be used to set exposure on most cameras - set it to -8, or at least -7 if that is too dark.
 
+Will only work if Camera API preference is set to 700!
+
 ### Enable last 3 options:
 
 Try to set autoexposure, exposure and gain of the camera from the next 3 options. It is suggested that you try the Open camera settings parameter first, but this way may work in some cases where that doesnt.
@@ -85,29 +87,26 @@ This will cause tracker 0 to not be tracked. Use this if you want to replace the
 
 ## Smoothing parameters
 
-This section refers to all parameters
+This section refers to all parameters related to smoothing the 3d position of trackers.
+
+### Smoothing time window:
+
+Most of the smoothing is done with linear interpolation using values in a time window. The bigger the window, the more past values will the algorithm use  and the smoother will movement be, at the cost of increased delay. 0.5 seconds works fine, but if that isnt responsive enough, you can put it lower. 0.3 can work fine, or even 0.2 in some setups, but putting it too low may cause detection to break.
 
 ### Additional smoothing:
 
-While the sliding mean does some smoothing, it is usually not enough to eliminate shaking. Aditional smoothing is done using a leaky integrator, with the formula: current_position = previous_position * value + tracked_position * (1-value).
+Additional smoothing done on top of the linear interpolation. Aditional smoothing is done using a leaky integrator, with the formula: current_position = previous_position * value + tracked_position * (1-value). Using this can make movement appear much smoother at almost no cost of delay.
 
-What this means is that the parameter is between 0 and 1, 0 meaning only using tracking data without smoothing and 1 meaning using only previous data. Decreasing this parameter will increase the speed, but also increase shaking. Experiment with diffrent values to find the sweet spot.
+What this means is that the parameter is between 0 and 1, 0 meaning only using tracking data without smoothing and 1 meaning using only previous data. Decreasing this parameter will increase the speed, but also increase shaking. Experiment with diffrent values to find the sweet spot, but 0.7 is usualy a good starting point.
 
+### Depth smoothing:
 
+When estimating pose of tracker, depth from the camera is less accurate. This parameter attempts to smooth depth more, in order to reduce shaking caused by wrong depth estimate when using multiple cameras.
 
-### Ignore tracker 0:
-
-This will cause tracker 0 to not be tracked. Use this if you want to replace the hip tracker with a vive puck/owotrack. Keep number of trackers at 3.
-
-
-
-
-On some cameras, and usually with OBS, the camera will be opened with the wrong resolution and aspect ratio. In that case, replace these values with the correct ones, probably 1280 x 720 or 1920 x 1080 in case of HD / Full HD.
+Would not reccomend using with only one camera, but you can try values around 0.1 or 0.2 in case of multiple cameras.
 
 ### Camera latency:
 
 The latency of the camera you use. Will always be a very small value, in the range of 0-0.1. Setting this properly will reduce the delay of trackers, but can introduce some shakyness.
 
-
-
-Will only work if Camera API preference is set to 700!
+You usualy only need this with cameras over wifi, while small values such as 0.02 may help reduce delay a bit even with USB cameras
