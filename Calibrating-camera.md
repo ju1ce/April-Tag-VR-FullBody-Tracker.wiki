@@ -10,6 +10,4 @@ Another indicator of how well calibrated is the camera is the grid: it has to be
 
 Sometimes, if the picture is too blurry or the lightning is bad, the pattern wont be detected. Make sure you have uniform lighting.
 
-![camera_calibration](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/calibrate-camera-video.mkv)
-
-Using an wooden chessboard for calibration. While the board is diffrent from the charuco board you will use, the process is the same.
+Video example of calibration is avalible [here](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/calibrate-camera-video.mkv)
