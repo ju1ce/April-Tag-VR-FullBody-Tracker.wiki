@@ -27,3 +27,7 @@ Starting the detection and an explanation of what you see on screen and what to 
 ### [Calibrating playspace](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/calibrating-playspace)
 
 Calibrating the camera and tracker positions to the SteamVR playspace.
+
+### [Using in VRChat](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Using-in-VRChat)
+
+How to use the tracking in VRChat.
