@@ -22,6 +22,8 @@
 
 - [Calibrating playspace](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/calibrating-playspace)
 
+- [Using in VRChat](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Using-in-VRChat)
+
 ## Other
 
 - [Parameters](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/parameters)
