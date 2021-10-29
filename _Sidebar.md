@@ -24,6 +24,8 @@
 
 - [Using in VRChat](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Using-in-VRChat)
 
+- [Refining parameters](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Refining-parameters)
+
 ## [Common problems](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Connecting-a-camera)
 
 ## Other
