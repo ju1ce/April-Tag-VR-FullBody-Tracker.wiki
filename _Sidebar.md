@@ -26,9 +26,9 @@
 
 - [Refining parameters](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Refining-parameters)
 
-## [Multiple cameras](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Using-multiple-cameras)
+### [Multiple cameras](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Using-multiple-cameras)
 
-## [Common problems](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Common-problems)
+### [Common problems](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Common-problems)
 
 ## Other
 
