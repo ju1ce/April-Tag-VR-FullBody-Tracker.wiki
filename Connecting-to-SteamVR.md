@@ -2,6 +2,18 @@
 
 **Since version 0.4, we have an installer! Simply run install_driver.exe from driver_files and it will do these steps for you!**
 
+### Common problems:
+
+**Installer says "apriltagtrackers" folder not found!**
+
+This usualy happens if you downloaded the wrong files. You need to download the latest version from the [releases](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/releases) tab, and make sure to download ApriltagTrackers-*.zip, not the source files!
+
+**Installer could not find config file!**
+
+Installer may ask for both Steam and SteamVR directories: make sure you dont point it to SteamVR when it asks for Steam!
+
+This may also happen if you had multiple installations of SteamVR on your pc, in which case you may need to install the driver manualy.
+
 ### Manual driver installation
 
 **Note:** This shouldn't be necesarry in most cases. Only do it if the installer fails for whatever reason.
