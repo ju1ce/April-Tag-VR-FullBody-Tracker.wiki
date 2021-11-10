@@ -16,4 +16,4 @@ Note that, in SteamVR, while trackers are rendered above everything else, so the
 
 ## Inside SteamVR
 
-Inside SteamVR, you shouldn see as many Vive trackers as you have trackers, which will move when you move. They will not be alligned correctly yet though: to allign them, follow the [next step](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/calibrating-playspace).
+Inside SteamVR, you should see as many Vive trackers as you have trackers, which will move when you move. They will not be alligned correctly yet though: to allign them, follow the [next step](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/calibrating-playspace).
