@@ -32,6 +32,8 @@ When camera is opened properly, you will see its resolution and fps in the upper
 
 ![camera_preview](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/connecting-a-camera-camerapreview.png)
 
+There is one more parameter to look at - you can check the Rotate camera parameters to rotate the camera sideways. This will give you more vertical space, meaning you can be closer to the camera. Check both clockwise and counterclockwise to turn it 180°.
+
 ## USB webcam specific parameters
 
 For usb webcams, the ID/IP of camera will be a number, like 0,1,2 etc. Try a number, save, and attempt to open camera until you find the correct one!
@@ -65,8 +67,6 @@ If camera doesn't open, first step is to plug the camera into another USB port. 
 If you cannot use the Open camera settings paramter, you may try the last 4 options in the Camera parameters section. Check Enable next 3 parameters, set camera autoexposure to 0, camera exposure to -7 and camera gain to 255, and try to open the camera. You should notice a diffrence if it worked properly.
 
 Some cameras also come with software that allows setting exposure and gain - if you have that, you can use it as well.
-
-Once that is set, there is one more parameter to look at - you can check the Rotate camera parameters to rotate the camera sideways. This will give you more vertical space, meaning you can be closer to the camera.
 
 ## IP Webcam specific parameters
 
