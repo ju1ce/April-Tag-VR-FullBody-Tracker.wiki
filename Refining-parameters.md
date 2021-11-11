@@ -63,3 +63,17 @@ Smoothing window just right:
 Smoothing window too large:
 
 ![Smoothing window of 30](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_30.gif)
+
+### Additional smoothing:
+
+Using 0.5, slightly smoother with basicaly no effect on delay:
+
+![Additional smoothing of 0.5](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/reg_sm_w:0.5.gif)
+
+Using 0.7, significantly smoother with minimal impact on delay:
+
+![Additional smoothing of 0.7](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/reg_sm_w:0.7.gif)
+
+Using 0.9, extremely smooth when stationary but introduces huge delay when moving:
+
+![Additional smoothing of 0.9](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/reg_sm_w:0.9.gif)
