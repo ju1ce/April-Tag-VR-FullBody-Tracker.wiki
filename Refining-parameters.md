@@ -50,21 +50,29 @@ Good values are something like 0.1 or 0.2.
 
 ## Smoothing parameter visualizations:
 
+Below is a demonstration of how smoothing works. Note that this is sythetic data, so it doesnt represent the tracking completely, but it should explain the principles.
+
 ### Smoothing time window:
 
-Smoothing window too low:
+The main smoother works by using x past values to make a linear motion model, and predict current position based on that. The images should explain how that works a bit better:
+
+Using only 5 past values, it doesnt help much in this situation: there is just too much noise to remove.
 
 ![Smoothing window of 5](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_5.gif)
 
-Smoothing window just right:
+Using 15 values, it looks a lot better. When we start or stop moving, the smoothing overshoots a bit, but quickly corrects itself, so its not very noticable in game.
 
 ![Smoothing window of 15](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_15.gif)
 
-Smoothing window too large:
+Using 30 values, the motion is very smooth, but it deviates from the actualy movement by quite a lot, which can be a problem during gameplay.
 
 ![Smoothing window of 30](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_30.gif)
 
+In this example, we used number of paramters, while in ATT we use a time window: using a 30 fps camera, 30 values correspond to time window of 1, 15 to time window of 0.5, and 5 to 0.15. Depending on your setup and ammount of noise it has, you may have diffrent results.
+
 ### Additional smoothing:
+
+Additional smoothing is much simpler: each frame, the position moves towards the new position by the given factor. This makes position very smooth when stationary, but there is a delay during movement.
 
 Using 0.5, slightly smoother with basicaly no effect on delay:
 
@@ -77,3 +85,19 @@ Using 0.7, significantly smoother with minimal impact on delay:
 Using 0.9, extremely smooth when stationary but introduces huge delay when moving:
 
 ![Additional smoothing of 0.9](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/reg_sm_w:0.9.gif)
+
+Again, your results may be diffrent based on your setup, but usualy 0.7 works great with minimal effect on performance.
+
+### Camera latency:
+
+Most cameras, especialy ones connected over wifi, will have some latency. We try to avoid it by predicting the values a few frames into the future, using the Camera latency parameter.
+
+A latency of 5 frames, which is 0.15s in case of a 30fps camera, is usualy too much for most cameras, but it is useful to show how it works. Due to using old data for preditctions, the smoother will take longer to respond to changes in movement and overshoot.
+
+![Camera latency of 5](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_l:5_15.gif)
+
+In the case of a more realistic value of 3, or around 0.1s, the effect is far less noticable.
+
+![Camera latency of 3](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_l:3_15.gif)
+
+Usualy, if you use a wired webcam, you want to use a value of 0.05 or so.
