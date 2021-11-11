@@ -55,3 +55,11 @@ Good values are something like 0.1 or 0.2.
 Smoothing window too low:
 
 ![Smoothing window of 5](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_5.gif)
+
+Smoothing window just right:
+
+![Smoothing window of 15](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_15.gif)
+
+Smoothing window too large:
+
+![Smoothing window of 30](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_30.gif)
