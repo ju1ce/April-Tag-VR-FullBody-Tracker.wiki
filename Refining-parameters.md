@@ -47,3 +47,11 @@ You only want to use this if you use multiple cameras. With pose estimation of t
 This is what this parameter tries to do. When estimating pose, we first check the smoothers prediction for the current frame. If the estimated pose has a less than Depth smoothing error from the predicted pose, then depth is discarded and predicted depth is used instead.
 
 Good values are something like 0.1 or 0.2.
+
+## Smoothing parameter visualizations:
+
+### Smoothing time window:
+
+Smoothing window too low:
+
+![Smoothing window of 5](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_5.gif)
