@@ -94,7 +94,7 @@ Most cameras, especialy ones connected over wifi, will have some latency. We try
 
 A latency of 10 frames, which is 0.33s in case of a 30fps camera, is exagerated and far too much for any camera, but it is useful to show how it works. Due to using old data for preditctions, the smoother will take longer to respond to changes in movement and overshoot.
 
-![Camera latency of 15](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_l:15_15.gif)
+![Camera latency of 10](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_l:10_15.gif)
 
 In the case of a more realistic value of 3, or around 0.1s, the effect is far less noticable.
 
