@@ -89,7 +89,7 @@ This will cause tracker 0 to not be tracked. Use this if you want to replace the
 
 ## Smoothing parameters
 
-This section refers to all parameters related to smoothing the 3d position of trackers.
+This section refers to all parameters related to smoothing the 3d position of trackers. Dont forget to check the [Refining parameters](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Refining-parameters) page for a more in depth descriptions and visualizations!
 
 ### Smoothing time window:
 
