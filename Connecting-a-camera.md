@@ -11,6 +11,9 @@ The first step is connecting a camera feed to you computer, refine its parameter
 
 Try whatever camera you have before buying any specificaly for this!
 
+**Best camera app for Android:** IP Webcam
+**Best camera app for Iphones:** iOS Camera for OBS Studio
+
 This step is probably the most complex, since you will have to find out what works best for you.
 Each of the methods has its pros and cons, so try them out and see what works best. If you know of any other option, feel free to use that!
 
