@@ -2,7 +2,7 @@ To use AprilTagTrackers, you will need a vr ready pc, some sort of a camera (a p
 
 To use as full body tracking in vr games such as VrChat, you will also need a VR headset. In case you want to use this as a vive tracker alternative for other purposes, it should be possible to get working even without a VR headset.
 
-## PC requrements
+## PC requirements
 
 AprilTag Trackers program runs on CPU and uses one whole thread to work. This means that, on modern cpus that support 8+ threads, running it shouldnt cause any performance problems. On older cpus with only 4 threads, however, running it alongside VR might slow things down a bit.
 
