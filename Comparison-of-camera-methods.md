@@ -85,4 +85,19 @@ The phone will now act as a regular webcam.
 * Sometimes doesn't work directly with ATT, and needs a seperate program such as OBS as a bridge
 * Higher latency
 
-This is currently regarded as the best option for IOS. Use the app to connect the phone to a PC, after which it will behave as a regular USB webcam.
+Use the app to connect the phone to a PC, after which it will behave as a regular USB webcam. You may also need to setup OBS to bridge the feed into ATT.
+
+---
+
+### Using iOS Camera Plugin for OBS
+
+#### Pros:
+
+* Works for Iphones
+* Supports manual exposure control
+
+#### Cons:
+
+* Uhh not sure yet
+
+This option was found just recently, so it isnt as well tested yet, but it seems to work well with all the required features. It seems like the best option for Iphones.
