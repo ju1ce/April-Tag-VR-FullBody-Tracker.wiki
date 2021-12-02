@@ -2,6 +2,8 @@ At first, the trackers will be in the floor. You need to calibrate playspace in 
 
 A camera should now appear in SteamVR, and six fields should appear in the program.
 
+To see how calibration looks like, you can also check the full setup video [here](https://www.reddit.com/r/juiceVRstuff/comments/r784se/short_video_of_the_entire_marker_tracking_setup/), which contains playspace calibration as well.
+
 ### Calibration with controllers
 
 To calibrate your playspace, you have to align the camera in SteamVR with your camera IRL. To do this, you can grab the camera by pressing the trigger on your left controller. Move the camera to its place, then press trigger again to drop it.
