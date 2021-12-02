@@ -28,4 +28,8 @@ Sometimes, if the picture is too blurry or the lightning is bad, the pattern won
 
 Video example of calibration is avalible [here](https://raw.githubusercontent.com/ju1ce/April-Tag-VR-FullBody-Tracker/master/images/calibrate-camera-video.mkv)
 
+Another example is also shown in the [video](https://www.reddit.com/r/juiceVRstuff/comments/r784se/short_video_of_the_entire_marker_tracking_setup/) uploaded to reddit.
+
 (Yes, its a download. Ill try to fix it so you can just watch it in the browser soon.)
+
+
