@@ -100,6 +100,6 @@ Use the app to connect the phone to a PC, after which it will behave as a regula
 
 #### Cons:
 
-* Uhh not sure yet
+* Very intrusive watermark for free version.
 
 This option was found just recently, so it isnt as well tested yet, but it seems to work well with all the required features. It seems like the best option for Iphones.
