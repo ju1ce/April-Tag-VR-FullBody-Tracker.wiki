@@ -36,7 +36,7 @@ Settable parameters: exposure, gain, focus
 Connection: Wired, WiFi
 
 Notes:
-* Might not work with ApriltagTrackers directly, some people need to use something like OBS to bridge its output to att
+* Set the resolution in 
 
 ## DroidCam OBS
 
