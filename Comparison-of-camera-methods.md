@@ -82,10 +82,12 @@ The phone will now act as a regular webcam.
 
 #### Cons:
 
-* Sometimes doesn't work directly with ATT, and needs a seperate program such as OBS as a bridge
-* Higher latency
+* FPS is locked at 30
+* Free version doesn't support manual exposure or focus control.
 
-Use the app to connect the phone to a PC, after which it will behave as a regular USB webcam. You may also need to setup OBS to bridge the feed into ATT.
+#### Tutorial:
+
+Use the app to connect the phone to a PC, after which it will behave as a regular USB webcam. Set the resolution in ATT to the exact output resolution in Camo Studio, 720x1280 is the default.
 
 ---
 
