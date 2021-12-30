@@ -36,7 +36,8 @@ Settable parameters: exposure, gain, focus
 Connection: Wired, WiFi
 
 Notes:
-* Set the resolution in 
+* Set the resolution in ATT to the exact output resolution in Camo or it will not display correctly or at all.
+* The camera ID will most likely be 2.
 
 ## DroidCam OBS
 
