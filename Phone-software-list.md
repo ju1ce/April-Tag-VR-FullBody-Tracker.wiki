@@ -28,6 +28,7 @@ Notes:
 
 ## Reincubate Camo
 Platform: IOS
+
 Price: Free (with restrictions), $4.99 USD / Month, $79.99 USD Lifetime
 
 Free version: resolution (up to 720x1280), small watermark on the bottom left corner
