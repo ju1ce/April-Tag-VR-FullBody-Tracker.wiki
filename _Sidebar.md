@@ -10,6 +10,8 @@
 
   - [Camera method comparison](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Comparison-of-camera-methods)
 
+  - [Connecting a PS Eye](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/Connecting-a-PS-EYE)
+
 - [The trackers](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/the-trackers)
 
 - [Calibrating camera](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/wiki/calibrating-camera)
