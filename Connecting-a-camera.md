@@ -66,6 +66,10 @@ Usually, reducing the camera resolution to 720p should be enough. Alternatively,
 
 If camera doesn't open, first step is to plug the camera into another USB port. Try both API preference 0 and 700. If nothing works, you may have to open the camera through OBS, and then bridge the stream into ATT from there using the virtualcam plugin. (you NEED the virtualcam plugin, not the built in virtual camera!)
 
+### Connecting to OBS Virtual Camera doesnt work
+
+The built in virtual camera of OBS does not work with ATT, you need to download the virtualcam plugin [here](https://obsproject.com/forum/resources/obs-virtualcam.949/). To start the virtualcam through the plugin, go to tools->virtualcam->start.
+
 ### Alternative methods of setting exposure
 
 If you cannot use the Open camera settings parameter, you may try the last 4 options in the Camera parameters section. Check Enable next 3 parameters, set camera auto exposure to 0, camera exposure to -7 and camera gain to 255, and try to open the camera. You should notice a difference if it worked properly.
