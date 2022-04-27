@@ -76,15 +76,15 @@ Additional smoothing is much simpler: each frame, the position moves towards the
 
 Using 0.5, slightly smoother with basicaly no effect on delay:
 
-![Additional smoothing of 0.5](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/reg_sm_w:0.5.gif)
+![Additional smoothing of 0.5](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/reg_sm_w-0.5.gif)
 
 Using 0.7, significantly smoother with minimal impact on delay:
 
-![Additional smoothing of 0.7](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/reg_sm_w:0.7.gif)
+![Additional smoothing of 0.7](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/reg_sm_w-0.7.gif)
 
 Using 0.9, extremely smooth when stationary but introduces huge delay when moving:
 
-![Additional smoothing of 0.9](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/reg_sm_w:0.9.gif)
+![Additional smoothing of 0.9](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/reg_sm_w-0.9.gif)
 
 Again, your results may be diffrent based on your setup, but usualy 0.7 works great with minimal effect on performance.
 
@@ -94,10 +94,10 @@ Most cameras, especialy ones connected over wifi, will have some latency. We try
 
 A latency of 10 frames, which is 0.33s in case of a 30fps camera, is exagerated and far too much for any camera, but it is useful to show how it works. Due to using old data for preditctions, the smoother will take longer to respond to changes in movement and overshoot.
 
-![Camera latency of 10](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_l:10_15.gif)
+![Camera latency of 10](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_l-10_15.gif)
 
 In the case of a more realistic value of 3, or around 0.1s, the effect is far less noticable.
 
-![Camera latency of 3](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_l:3_15.gif)
+![Camera latency of 3](https://github.com/ju1ce/April-Tag-VR-FullBody-Tracker/blob/master/images/li_l-3_15.gif)
 
 Usualy, if you use a wired webcam, you want to use a value of 0.05 or so.
