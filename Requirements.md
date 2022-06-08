@@ -1,4 +1,4 @@
-To use AprilTagTrackers, you will need a vr ready pc, some sort of a camera (a phone also works, very well actualy!), and some handmade trackers.
+To use AprilTagTrackers, you will need a VR ready pc, some sort of camera (a phone also works, very well actually!), and some handmade trackers.
 
 To use as full body tracking in vr games such as VrChat, you will also need a VR headset. In case you want to use this as a vive tracker alternative for other purposes, it should be possible to get working even without a VR headset.
 
