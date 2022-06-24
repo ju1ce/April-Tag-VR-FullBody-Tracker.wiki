@@ -1,4 +1,3 @@
-# Design
 ## Tasks
 The most basic set of tasks to fully produce the expected output.
 In this case, reading images from one or more cameras, to a set of tracker poses sent to a driver.
