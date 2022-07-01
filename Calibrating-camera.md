@@ -8,9 +8,11 @@ A window will open with the camera feed. Every few seconds, the camera will take
 
 Since v0.4, the calibration will also give feedback on how good is the current calibration. The corners will stay on the image as dots, with the color representing their reprojection error: yellow is bad calibration, purple is good calibration. Make sure most of the dots are purple before proceeding to the next step! (or at least green).
 
-Another indicator of how well calibrated is the camera is the grid: it has to be nicely spread over the whole image, shaking as little as possible. Once that is done, press OK to finish calibration.
+Another indicator of how well calibrated is the camera is the grid: it has to be nicely spread over the whole image, shaking as little as possible. (On high FOV cameras, the grid can be a bit curved and smaller than the image. As long as the curvature is even and the grid is fairly still, it is fine). Once that is done, press OK to finish calibration.
 
 Sometimes, if the picture is too blurry or the lightning is bad, the pattern wont be detected. Make sure you have uniform lighting.
+
+Another thing to note is that the camera must not be mirrored! If the camera is mirrored, it will not detect the grid. You can fix this with the "mirror camera" parameter.
 
 ## Examples of calibration:
 
