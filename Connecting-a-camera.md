@@ -78,8 +78,10 @@ Some cameras also come with software that allows setting exposure and gain - if 
 
 ## IP Webcam specific parameters
 
-For IP Webcam, you can set resolution in the app -  try to have a 4:3 aspect ratio, around 800x600 works best. Use portrait mode if you use all three trackers, and landscape 
+To connect IP Webcam to ATT, you have to write the IP that is written in the app into the IP or ID of camera parameter, adding /video to the end. The final IP will be in the form of http://x.x.x.x:8080/video. Make sure that Camera API preference is set to 0 or it wont work!
 
-In the downloaded folder, in /utilities, there is a set_exposure.bat script. Edit it, writing in your cameras IP address, and the desired exposure - test a few to find the one with the best brightness, but it should be under 10 ms, or 10000 ms.
+For IP Webcam, you can set resolution in the app itself rather than in ATT -  try to have a 4:3 aspect ratio, around 800x600 works best. Using more than 720p will increase latency without any real benefit. Use portrait mode if you use all three trackers, and landscape if you only use two and point it at your legs only.
 
-Running this script will now set the exposure of your phones camera, if your phone supports it.
+In the downloaded folder, in /utilities, there is a set_exposure.bat script. Edit it, writing in your cameras IP address, and the desired exposure - test a few to find the one with the best brightness, but it should be under 10 ms, or 10000 ns. Running this script will now set the exposure of your phones camera, if your phone supports it.
+
+Alternatively, you can also open the IP in the browser (skip the "/video" part here) and set camera settings here.
