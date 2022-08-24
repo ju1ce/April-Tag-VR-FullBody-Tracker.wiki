@@ -4,6 +4,12 @@ A camera should now appear in SteamVR, and six fields should appear in the progr
 
 To see how calibration looks like, you can also check the full setup video [here](https://www.reddit.com/r/juiceVRstuff/comments/r784se/short_video_of_the_entire_marker_tracking_setup/), which contains playspace calibration as well.
 
+**Cant see the camera or trackers?**
+
+- The camera is only visible in the empty SteamVR space thing, so make sure that you exit SteamVR home or camera wont show up.
+- Make sure that you pressed 6. Start on the ApriltagTrackers window to actualy start detection, only connecting will not make camera and trackers appear.
+- SteamVR, for some reason, renders the camera behind everything, even the square on the floor. What this means is that the camera can often appear invisible when it is in front of that square. You can usualy continue normaly with calibration, just move the camera a bit higher (you can grab the camera even if you do not see where it is, or you can set the position manualy to somewhere where you know you can see it (for example, X:0 Y:200 Z:0 will place the camera in the center of the playspace, 2 meters above the floor, where it should be clearly visible))
+
 ### Calibration with controllers
 
 To calibrate your playspace, you have to align the camera in SteamVR with your camera IRL. To do this, you can grab the camera by pressing the trigger on your left controller. Move the camera to its place, then press trigger again to drop it.
