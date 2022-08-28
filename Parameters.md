@@ -79,6 +79,8 @@ The Aruco library is less accurate and less robust than Apriltag, but works much
 
 If you use any of the non standard libraries, you also have to make your trackers out of the corresponding markers. Marker ids 0-44 is still tracker id 0, 45-89 tracker id 1 etc.
 
+**tagCustom29h10** Since v0.7.1, this library has been added to work with dodecahedron shaped trackers. These trackers are still experimental and will work worse if your calibrations arent perfect, so only attempt them if you are very familiar with ATT! The files are pinned in the dev-talk channel on the discord, and you have to set "markersPerTracker" to 11 in config.yaml.
+
 ### Use centers of trackers
 
 By default, trackers in SteamVR will follow the main marker on each tracker. This will move it to the center instead. This can reduce some jitter, so it is recommended to set to true.
