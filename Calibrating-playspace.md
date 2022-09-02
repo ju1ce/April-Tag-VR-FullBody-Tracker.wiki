@@ -2,6 +2,8 @@ At first, the trackers will be in the floor. You need to calibrate playspace in 
 
 A camera should now appear in SteamVR, and six fields should appear in the program.
 
+**Note:** There is currently a but in 0.7 versions which causes the camera to spawn on the ground, in the center of the playspace. This means that it will be invisible, as it will render behind the square thing on the floor, but it is there, you can still grab it and move it higher to make it visible.
+
 To see how calibration looks like, you can also check the full setup video [here](https://www.reddit.com/r/juiceVRstuff/comments/r784se/short_video_of_the_entire_marker_tracking_setup/), which contains playspace calibration as well.
 
 **Cant see the camera or trackers?**
