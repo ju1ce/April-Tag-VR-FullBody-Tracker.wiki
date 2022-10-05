@@ -50,6 +50,8 @@ Example of a leg tracker that I use:
 
 The hip tracker is a bit more complicated, however, since the entire tracker has to be solid for good tracking. Making a solid tracker around the hip can be uncomfortable, and making it in two pieces will cause additional jitter. The simplest solution is to use a phone with owotrack instead for the hip.
 
+You can also just not use a hip tracker at all, it should work well enough for most uses. It will not work well for stuff like laying down, or stuff where hip tracking is more important such as dancing.
+
 ### Other setups
 
 **MAKE SURE ALL MARKERS ARE THE SAME SIZE!**
