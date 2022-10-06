@@ -47,9 +47,13 @@ You can also take a look at the vrserver.txt file (in Steam/logs), and search it
 
 If you can't find that line, the driver was not installed correctly. If install_driver.exe fails to install it, you can try to install it manualy.
 
+### Error when connecting to SteamVR as a client
+
+If you get this error, it can sometimes be fixed by restarting SteamVR. If that doesn't work, try running ApriltagTrackers.exe as admon.
+
 ### Other errors
 
-If you get any other error, the first thing to try is to restart SteamVR. Make sure it isn't running as Administrator. In rare cases, you may have to reinstall SteamVR as well.
+If you get any other error, the first thing to try is to restart SteamVR and trying to run att as admin. Check SteamVR settings -> startup -> addons, and disable everything except for apriltagtrackers and the headset driver. In rare cases, you may have to reinstall SteamVR as well, as it just behaves weirdly sometimes.
 
 ### No error
 
