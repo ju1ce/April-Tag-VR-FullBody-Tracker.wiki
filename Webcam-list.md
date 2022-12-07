@@ -12,10 +12,10 @@ Notes:
 * What should you be careful of?
 
 ## PS3 Eye camera
-Performance: Fast/Medium, depending on lighting
+Performance: Fast
 
-Best parameters: 70 fps, cant set gain or exposure
+Best parameters: 75 fps, exposure 80, gain 100 (or somewhere around there, depends on lighting)
 
 Notes: 
-* To use the camera directly in ApriltagTrackers, you need the PS3Eye Directshow driver, also known as the PS eye universal driver. This driver does not support changing gain and exposure, which means you need good lighting to get good performance.
-* CL-Eye driver supports setting gain and exposure, but does not work with ApriltagTrackers directly. To increase tracking performance, you may try using this driver, then use OBS with virtualcam plugin.
+* To use the camera directly in ApriltagTrackers, you need the PS3Eye Directshow driver, also known as the PS eye universal driver. While the "open camera settings" parameter will not work, you can use Camera API 9100 to set exposure and gain using the coresponding parameters.
+* CL-Eye driver doesnt work directly in ATT. You should probably just uninstall it and install the one mentioned above.
