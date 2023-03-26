@@ -70,6 +70,8 @@ First, follow the DroidCam OBS official tutorial to get the phone-OBS connection
 Then, follow the OBS VirtualCam plugin tutorial to stream to a virtual camera.
 The phone will now act as a regular webcam.
 
+NOTE: OBS built in virtual camera does not work with ATT, you need to download the virtualcam plugin!
+
 ---
 
 ### Using Reincubate Camo
@@ -102,3 +104,5 @@ Use the app to connect the phone to a PC, after which it will behave as a regula
 * Very intrusive watermark for free version.
 
 This option was found just recently, so it isn't as well tested yet, but it seems to work well with all the required features. It seems like the best option for iPhones.
+
+NOTE: OBS built in virtual camera does not work with ATT, you need to download the virtualcam plugin!
